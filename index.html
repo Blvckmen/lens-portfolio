@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<!-- Through the Lens portfolio template. Copyright (c) 2026 Daniel Obeng, danielobeng.dev. MIT licence. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+
+<!-- Change these four lines. Search engines and shared links read them, and they can't read content.js. -->
+<title>Odile Fenn, photographer</title>
+<meta name="description" content="Odile Fenn photographs small things, close up, for brands, magazines and museums.">
+<meta property="og:title" content="Odile Fenn, photographer">
+<meta property="og:description" content="Small things, photographed until they look enormous.">
+
+<!-- For a picture on shared links, put your site's full address here and remove the arrows around the line. -->
+<!-- <meta property="og:image" content="https://yoursite.com/images/preview.jpg"> -->
+
+<meta name="theme-color" content="#FF7F4A">
+<link rel="icon" href="images/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="lens" aria-hidden="true"></canvas>
+<header id="top"><button id="home"></button><button id="menu-button" aria-haspopup="true" aria-expanded="false" aria-controls="menu">Menu</button></header>
+<div id="menu" hidden></div>
+<section id="hello"><h1 id="title"></h1><p id="intro"></p><button id="start" class="button main"></button></section>
+<section id="card"><h2 id="name"></h2><p id="note"></p><p id="by"></p><p id="alt" class="unseen"></p><button id="again" class="button">Focus it myself</button></section>
+<div id="focusing"><p id="hint">Drag around the lens to focus</p><button id="auto" class="button">Focus for me</button></div>
+<nav id="shoots" aria-label="Shoots"></nav>
+<div id="moves"><button id="back" aria-label="Previous photo"></button><span id="count"></span><button id="next" aria-label="Next photo"></button></div>
+<main id="page" hidden></main>
+<dialog id="about"><button id="shut" aria-label="Close"></button><div></div></dialog>
+<p id="says" class="unseen" role="status"></p>
+<noscript><p class="help">This portfolio needs JavaScript. Turn it on in your browser's settings, then reload the page.</p></noscript>
+
+<script src="content.js"></script>
+<script src="lib/three.js"></script>
+<script src="lens.js"></script>
+<script src="viewfinder.js"></script>
+</body>
+</html>
