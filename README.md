@@ -1,5 +1,7 @@
 # Through the Lens: a 3D portfolio for photographers
 
+**[Try it live](https://blvckmen.github.io/lens-portfolio/)**, on a phone or a computer.
+
 A free portfolio website that puts a camera lens in your visitors' hands. Your name is engraved around the front. They look in, the blades open, and your photo is there, out of focus. Turn the ring and it snaps sharp.
 
 ![A large black camera lens on an orange background, with a jellyfish visible through the glass](images/preview.jpg)

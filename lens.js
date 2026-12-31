@@ -95,7 +95,7 @@ window.makeLens = ({ canvas, me, still, onFocus, onBlur, onEnter, onLost, qualit
   }
   function draw() { place(); renderer.render(scene, camera); }
   const once = () => { if (!frame && !paused && began) draw(); };
-  function loop(t) { frame = requestAnimationFrame(loop); const real = (t - before) / 1000; before = t; let d = Math.min(.06, real); while (d > 0) { const s = Math.min(d, 1 / 90); step(s); d -= s; } draw(); if (quality === undefined && real < .5) { frames++; spent += real; if (spent > 2.5) { const fps = frames / spent; frames = spent = 0; slow = fps < 42 ? slow + 1 : 0; if (slow > 1 && level > 0) { level--; slow = 0; fit(); } } } }
+  function loop(t) { frame = requestAnimationFrame(loop); const real = (t - before) / 1000; before = t; let d = Math.min(.06, real); while (d > 0) { const s = Math.min(d, 1 / 90); step(s); d -= s; } draw(); if (quality === undefined && real < .5) { frames++; spent += real; if (spent > 1.5) { const fps = frames / spent; frames = spent = 0; slow = fps < 42 ? slow + 1 : 0; if (slow > 1 && level > 0) { level--; slow = 0; fit(); } } } }
   const stop = () => { cancelAnimationFrame(frame); frame = 0; }; function run() { if (paused || document.hidden || still()) return stop(); if (!frame) { before = performance.now(); frame = requestAnimationFrame(loop); } }
   function fit() { const w = canvas.clientWidth || innerWidth, h = canvas.clientHeight || innerHeight; size = { w, h }; renderer.setPixelRatio(Math.min(devicePixelRatio, [1, 1.5, 2][level])); renderer.setSize(w, h, false); camera.aspect = w / h; camera.updateProjectionMatrix(); once(); }
 
