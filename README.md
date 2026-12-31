@@ -11,6 +11,7 @@ A free portfolio website that puts a camera lens in your visitors' hands. Your n
 - **Nobody gets stuck.** If a visitor doesn't touch it, the lens focuses by itself in a moment.
 - **Your colours.** Each shoot has its own background, and the words change to stay readable on it.
 - **One file to edit.** Your words and photos are listed in `content.js`. You don't need to know any 3D.
+- **Made for thumbs.** Swipe up to look through the lens, drag to focus, then swipe for the next photo.
 - **Everyone can use it.** It works on phones and with a keyboard, and respects reduced motion. People without 3D get the same photos on a well-made ordinary page.
 - **No build step, no tracking**, and nothing loaded from other sites.
 
