@@ -24,8 +24,20 @@ It suits product, fashion, food and close-up photography. Odile Fenn, the photog
 1. Press **Use this template** at the top of this page, or download the ZIP.
 2. Put your photos in the `photos` folder. JPEGs about 1800 pixels on the long side are ideal. Upright ones work too.
 3. Open `content.js` in any text editor. Change the name and words, and list your photos. Start each shoot with a strong one.
-4. In `index.html`, change the four lines near the top. Search engines and shared links read those.
+4. Change the marked lines at the top of `index.html`. Search engines and shared links read those. One of them is the picture people see when your link is shared: put your own address there, and your own picture in `images/preview.jpg`.
 5. Delete the example photos and `PHOTOS.md`.
+
+**If something's wrong,** a yellow box tells you what: a picture that can't be found, a misspelt word, or a name left over from the example. Only you see it, on your own computer. With Node installed, `node check.js` gives the same list.
+
+### Or let an AI assistant do it
+
+Open the project in any AI assistant that can edit files, and paste this. It has its own guide in `AGENTS.md`.
+
+```
+Read AGENTS.md in this project, then help me make this portfolio mine.
+Ask me for what you need, a few questions at a time. Use only what I tell you: don't invent clients, numbers, quotes or awards.
+When you've finished, run the checker and tell me what's still sample text.
+```
 
 ### See it on your computer
 
@@ -68,6 +80,8 @@ Anything on a website can be copied, whatever the page does to stop it. Upload o
 | File | What it does |
 | --- | --- |
 | `content.js` | Everything you write. The only file you need to edit |
+| `check.js` | Finds mistakes in `content.js` while you're editing |
+| `AGENTS.md` | A guide for AI assistants |
 | `index.html` | The page, and the text search engines read |
 | `style.css` | Words and buttons |
 | `viewfinder.js` | The controls, links and the page version |
